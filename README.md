@@ -2,7 +2,7 @@
 
 > Uma demo local de automação/IA que sanitiza, classifica e roteia chamados fictícios sem enviar dados a serviços externos.
 
-[![CI](https://github.com/matheuspalma91-beep/triage-flow-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/matheuspalma91-beep/triage-flow-lab/actions/workflows/ci.yml)
+[![CI](https://github.com/matpalma/triage-flow-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/matpalma/triage-flow-lab/actions/workflows/ci.yml)
 [![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-242424)](LICENSE)
 ![Runtime](https://img.shields.io/badge/runtime-Node.js-242424)
 
@@ -44,7 +44,7 @@ Entradas e saídas:
 O projeto inclui dados de treino, avaliação e inbox inteiramente fictícios. Execute:
 
 ```bash
-git clone https://github.com/matheuspalma91-beep/triage-flow-lab.git
+git clone https://github.com/matpalma/triage-flow-lab.git
 cd triage-flow-lab
 npm ci
 npm run check
@@ -106,5 +106,5 @@ Triage Flow Lab is a fully local automation demo for fictional support tickets. 
 
 ## Licença
 
-Código distribuído sob a [licença MIT](LICENSE). Perfil: [@matheuspalma91-beep](https://github.com/matheuspalma91-beep).
+Código distribuído sob a [licença MIT](LICENSE). Perfil: [@matpalma](https://github.com/matpalma).
 
